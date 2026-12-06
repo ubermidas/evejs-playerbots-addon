@@ -80,7 +80,7 @@ function defaults() {
     // The model leaves the GPU after this long without requests.
     keepAlive: process.env.BRAIN_KEEP_ALIVE || "10m",
     // Models that, when loaded on the shared GPU, make the bots go quiet.
-    // Empty: the brain never pauses for another model (Indra, 2026-12-04).
+    // Empty: the brain never pauses for another model (Luna, 2026-12-04).
     pauseWhenLoaded: String(process.env.BRAIN_PAUSE_WHEN_LOADED || ""),
     concurrency: Math.max(1, Number(process.env.BRAIN_CONCURRENCY) || 2),
     // Background thinking (pilots' lives, news, off-duty talk, corporation

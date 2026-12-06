@@ -1,6 +1,6 @@
 "use strict";
 
-// Which pilots are real and which are data (decided with Indra, 2026-12-05).
+// Which pilots are real and which are data (decided with Luna, 2026-12-05).
 //
 // A pilot is real (a registered session, a ship in space) only where a
 // player could see it fly:
@@ -162,7 +162,7 @@ function dataStepMs() {
 // A pilot working on paper in space (out of sight): a mining trip, a
 // security patrol, a mission site, a gathering run, a PI pickup or a sov
 // capture. Its record still says docked, but it is out at its work site:
-// station guest lists leave it out (Indra, 2026-12-06: working means
+// station guest lists leave it out (Luna, 2026-12-06: working means
 // undocked for the trades that work in space). Local still lists it.
 const PAPER_STAGES = new Set(["sim-mining", "sim-patrol", "paper-collect", "paper-scoring"]);
 // An explorer scanning, hacking or walking a wormhole chain is in space.

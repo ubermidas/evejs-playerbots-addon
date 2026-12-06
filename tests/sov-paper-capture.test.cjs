@@ -1,7 +1,7 @@
 "use strict";
 
 // Sov work out of sight runs the Entosis capture on paper through the game's
-// capture authorities (Indra, 2026-12-06).
+// capture authorities (Luna, 2026-12-06).
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");

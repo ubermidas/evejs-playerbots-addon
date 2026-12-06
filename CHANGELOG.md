@@ -171,7 +171,7 @@ the Windows launcher package adds a fourth number for its own releases.
   autoscale's floor replaces Director cap floor while the autoscale is on.
   `EVEJS_PLAYER_BOTS_AUTOSCALE_FLOOR` and `EVEJS_PLAYER_BOTS_MIN_WORKING`
   still set fixed numbers. The perf record shows how many were called in.
-- **Review round (Indra's answers, 2026-12-06).**
+- **Review round (Luna's answers, 2026-12-06).**
   - *A late brain:* when the brain misses a player's wait (a PM, an
     @mention, corp or fleet chat aimed at a bot), the bot says in character
     that its comms are lagging, the server log and the dashboard (brain
@@ -226,7 +226,7 @@ the Windows launcher package adds a fourth number for its own releases.
     while docked, so the fleet window, fleet chat orders and warps could
     miss them). A bot that accepts a player's invitation is registered at
     once; such bots are never cut by the autoscale.
-- **CONCORD corporations fly Marshals** (Indra, 2026-12-05). Their pilots
+- **CONCORD corporations fly Marshals** (Luna, 2026-12-05). Their pilots
   had never got one: a Marshal needs Black Ops (itself on a Battleship V),
   the catalog's Marshal fits carry officer and deadspace modules over the
   GM budget, and CONCORD hulls are not on the market.

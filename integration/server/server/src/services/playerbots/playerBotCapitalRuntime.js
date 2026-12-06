@@ -543,7 +543,7 @@ async function advanceCyno(operation, bot, kit) {
       cyno.litAt = Date.now();
       cynos.set(corporationID, cyno);
       kit.record(operation, `Cyno lit in ${goal}.`);
-      // A lit cyno is seen (Indra, 2026-12-06: cyno sightings tell players
+      // A lit cyno is seen (Luna, 2026-12-06: cyno sightings tell players
       // where capitals and jump freighters are going).
       try { require("./playerBotConvoyRuntime").cynoSighted(corporationID, goal); } catch (_) { /* news is optional */ }
     }

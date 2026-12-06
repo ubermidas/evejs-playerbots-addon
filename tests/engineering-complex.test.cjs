@@ -1,6 +1,6 @@
 "use strict";
 
-// Builders work at their corporation's engineering complex (Indra,
+// Builders work at their corporation's engineering complex (Luna,
 // 2026-12-06): the complex nearest headquarters with a manufacturing plant
 // online is the industry hub; none yet means the builders wait.
 const { test } = require("node:test");

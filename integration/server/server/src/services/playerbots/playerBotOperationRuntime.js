@@ -4255,7 +4255,7 @@ async function advanceUpgrade(operation, bot) {
           }
           if (!retried && shortage) {
             // Too much for this pilot's skills: the same fit with plain
-            // modules on the same hull (Indra, 2026-12-05: plain fits when the
+            // modules on the same hull (Luna, 2026-12-05: plain fits when the
             // original does not fit CPU/PG either).
             let twin = null;
             try { twin = require("./playerBotFitCatalogRuntime").usePlain(bot, operation.hullTypeID); } catch (_) { twin = null; }

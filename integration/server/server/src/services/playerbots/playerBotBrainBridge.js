@@ -87,7 +87,7 @@ function setBrainOnline(online) {
   try { require("./playerBotChatRuntime").announceBrainState(online, oneBotPerWatchedSystem()); } catch (_) { /* best effort */ }
 }
 
-// The brain was late answering a player (Indra, 2026-12-05): the bot told
+// The brain was late answering a player (Luna, 2026-12-05): the bot told
 // the player so (playerBotChatRuntime), the server log and the dashboard
 // (status().late) say so, and bots run on their own lines (the brain-offline
 // routine) until the brain answers a probe on time again.

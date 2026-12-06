@@ -481,7 +481,7 @@ function headquarters(corporationID) {
   }
 }
 
-// Where a corporation's industry works (Indra, 2026-12-06): a bot-run
+// Where a corporation's industry works (Luna, 2026-12-06): a bot-run
 // corporation builds at its own engineering complex nearest headquarters
 // (none yet: nowhere, and it builds one); a player corporation's queue is
 // built at its headquarters as before.

@@ -299,7 +299,7 @@ function publishBulletins(now = deps.now()) {
 }
 
 // ---------------------------------------------------------------- newsroom
-// (Indra, 2026-12-05) A six-hourly kill report instead of a line per kill
+// (Luna, 2026-12-05) A six-hourly kill report instead of a line per kill
 // (no ISK figures), and the news reaches players: they are joined to the
 // Galactic News channel once (they can leave it), get one mail a day with
 // the top stories, now and then hear a bot in their system bring a story up
@@ -388,7 +388,7 @@ function humanSessions() {
 }
 
 // The daily mail goes to every player account, on its first character
-// (Indra, 2026-12-05). Bots and deleted characters are left out.
+// (Luna, 2026-12-05). Bots and deleted characters are left out.
 function digestReaders() {
   const firstByAccount = new Map();
   let ids = [];
@@ -901,7 +901,7 @@ function tick(now = deps.now()) {
     try {
       if (Math.random() < INCURSION_CHANCE && !all.incursions.some((entry) => entry.until > now)) startIncursion(now);
       else if (Math.random() < SHOCK_CHANCE) startShock(now);
-      // Pilots getting rich or broke are not news (Indra, 2026-12-05: ISK
+      // Pilots getting rich or broke are not news (Luna, 2026-12-05: ISK
       // gains and losses are not interesting to players).
     } catch (error) { stats.lastError = `events: ${String(error && error.message || error).slice(0, 120)}`; }
   }

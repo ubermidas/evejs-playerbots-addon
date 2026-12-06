@@ -23,7 +23,7 @@ const MIN_PER_TICK = 10;
 // last batch halves the next one.
 const MAX_PER_TICK = 120;
 // Below the floor, the missing pilots are sent to work within this time
-// whatever the lag (Indra, 2026-12-06: make SURE the floor holds).
+// whatever the lag (Luna, 2026-12-06: make SURE the floor holds).
 const FLOOR_FILL_SECONDS = 10 * 60;
 const BASE_RETRY_MS = 90_000;
 const MAX_RETRY_MS = 30 * 60_000;
@@ -85,7 +85,7 @@ function createPlanner(options = {}) {
     const auto = snapshot.autoscale && snapshot.autoscale.enabled ? snapshot.autoscale : null;
     if (ticks % CAP_EVERY === 0) {
       if (auto) {
-        // As many pilots as the server keeps up with (Indra, 2026-12-05):
+        // As many pilots as the server keeps up with (Luna, 2026-12-05):
         // players feel no lag (event loop p95 under autoscale.lagMs) and bot
         // jobs start on time (lateness under autoscale.latenessMs). Either
         // one failing cuts the cap below what is working now; both well

@@ -854,7 +854,7 @@ function formEscortFleets(active, taken, settings) {
     if (!bot || !availableForFleet(bot)) continue;
     taken.add(commanderID);
     // Freight convoys: the escort grows with the cargo's value; cheap runs
-    // fly alone (Indra, 2026-12-06).
+    // fly alone (Luna, 2026-12-06).
     const value = Number(operation.convoyValue) || 0;
     const wanted = operation.kind === "alliance-courier" && value > 0
       ? (value < 300_000_000 ? 0 : value < 1_000_000_000 ? 2 : value < 3_000_000_000 ? 4 : settings.size - 1)

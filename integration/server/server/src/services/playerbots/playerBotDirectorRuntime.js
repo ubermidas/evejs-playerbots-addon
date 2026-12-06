@@ -2870,7 +2870,7 @@ async function runDirectorInternal(bots = [], options = {}) {
     const residentCount = systemID ? rosterSystemCounts.get(systemID) || 0 : 0;
     // The per-system limit protects loaded systems: pilots out of sight are
     // data and load nothing, so it applies only where a player could see
-    // (Indra, 2026-12-06: the floor must hold; out of sight thousands of
+    // (Luna, 2026-12-06: the floor must hold; out of sight thousands of
     // pilots in crowded home systems were held to relocation trips).
     const residentOverLimit = Boolean(systemID && residentCount > autonomousSystemLimit && !humanControlled &&
       (!crowdingWatched || crowdingWatched.has(systemID)));
@@ -3137,7 +3137,7 @@ async function runDirectorInternal(bots = [], options = {}) {
         }
       }
     }
-    // Nothing found: a job from the pilot's own trade (Indra, 2026-12-06:
+    // Nothing found: a job from the pilot's own trade (Luna, 2026-12-06:
     // the floor must hold; half the director's tries came back empty).
     if (!assignment && !humanControlled) {
       // Never mining as a fallback (everyone ends up mining): the pilot's own

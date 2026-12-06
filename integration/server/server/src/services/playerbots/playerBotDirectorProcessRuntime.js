@@ -46,7 +46,7 @@ function positive(value) {
   return number > 0 ? number : 0;
 }
 
-// Autoscale (Indra, 2026-12-05): as many pilots work as the server keeps up
+// Autoscale (Luna, 2026-12-05): as many pilots work as the server keeps up
 // with: player lag (event loop p95) under EVEJS_PLAYER_BOTS_AUTOSCALE_LAG_MS
 // (100) and bot jobs starting within EVEJS_PLAYER_BOTS_AUTOSCALE_LATENESS_MS
 // (60 s) of when they are due. The planner moves the working cap; when work
@@ -60,7 +60,7 @@ const CUT_PER_TICK = 10;
 const CUT_AFTER_TICKS = 3;
 const resting = new Map(); // characterID -> until (ms)
 let overCapTicks = 0;
-// The living floor: half the roster works at all times (Indra, 2026-12-06:
+// The living floor: half the roster works at all times (Luna, 2026-12-06:
 // 500 is nowhere near enough). Half is about the share of pilots inside
 // their play hours at any moment (54% measured with 5,028 pilots), so every
 // pilot awake works and each corporation keeps about half its pilots busy.
@@ -265,7 +265,7 @@ function buildSnapshot(now = Date.now()) {
     if (!near && isResting(id, now)) { restingCount += 1; reserve.push({ id, specialty, corporationID: positive(bot.corporationID) }); continue; }
     idle.push({ id, specialty, corporationID: positive(bot.corporationID), ...(near ? { near: true } : {}) });
   }
-  // At least the living floor works at all times (half the roster; Indra,
+  // At least the living floor works at all times (half the roster; Luna,
   // 2026-12-05/06: corporations populated and working when no player is on).
   // Short of that, pilots outside their play hours or resting from a cut
   // are called in, from the corporations with the smallest share of their

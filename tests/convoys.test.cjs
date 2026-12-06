@@ -2,7 +2,7 @@
 
 // Freight convoys: public courier contracts for corporation hauling, taken by
 // the corporation's freighter pilots, tracked by leaks and sightings
-// (Indra, 2026-12-06).
+// (Luna, 2026-12-06).
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const path = require("node:path");

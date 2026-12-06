@@ -392,7 +392,7 @@ async function say(bot, kind, values, options = {}) {
     try { text = await deps.brain().requestLine(bot, kind, values); } catch (_) { text = null; }
   }
   // The brain was asked for an answer a player is waiting on and missed the
-  // wait (Indra, 2026-12-05): the bot says it is lagging, the brain is noted
+  // wait (Luna, 2026-12-05): the bot says it is lagging, the brain is noted
   // late (log, dashboard) and bots use their own lines until it answers on
   // time again.
   let replyKinds = null;

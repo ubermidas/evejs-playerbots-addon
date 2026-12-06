@@ -1,6 +1,6 @@
 "use strict";
 
-// Convoys: hauling as public courier contracts (Indra, 2026-12-06). The goal
+// Convoys: hauling as public courier contracts (Luna, 2026-12-06). The goal
 // is trackable, gank-able freighter and jump freighter runs players can hunt
 // for real loot.
 //
