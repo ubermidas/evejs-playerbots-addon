@@ -5,6 +5,11 @@ the Windows launcher package adds a fourth number for its own releases.
 
 ## Unreleased: combat pilots stick to their job
 
+- **Null-sec work orders mine at home.** `/bots corp work` for a corporation
+  whose HQ is in low or null security no longer sends its miners to the
+  nearest high-sec belts. They mine in the corporation's own space: a live
+  moon field of the corporation or its alliance within 3 jumps of the HQ
+  first, then the territory's mining base, then the HQ's own belts.
 - **Dashboard counts on-paper pilots.** Online and In space now count
   pilots working out of sight as players see them: online when the online
   list shows them, in space when their job has them undocked on paper. The
